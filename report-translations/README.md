@@ -10,6 +10,7 @@ report.
 
   es  Spanish        sw  Swahili       rw  Kinyarwanda
   ne  Nepali         my  Burmese       ksw S'gaw Karen
+  fr  French         am  Amharic
 
 Drafts pending district-translator review (see the banner on each sheet).
 Regenerate with 3_Processes/3.3_Reporting/html-prototype/build-translation-sheets.mjs
