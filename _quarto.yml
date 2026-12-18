@@ -58,6 +58,7 @@ format:
       body-width: 1200px
     include-in-header:
       - text: |
+          <meta name="business-profile-verification" content="1GeUhhjXZBouaR0fTW0mpKxauLKb3mKMIPYeXKEOs04">
           <link rel="preconnect" href="https://fonts.googleapis.com">
           <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
           <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
